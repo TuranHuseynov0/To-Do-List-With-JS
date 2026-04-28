@@ -1,0 +1,160 @@
+/* Ümumi tənzimləmələr */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 80px;
+    color: #2d3436;
+}
+
+/* Əsas Konteyner */
+#container {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    animation: fadeIn 0.6s ease-out;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+    text-align: center;
+}
+
+/* Giriş Sahəsi (Input Group) */
+.input-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+input {
+    flex: 1;
+    padding: 14px 18px;
+    border: 2px solid transparent;
+    background: #f1f3f5;
+    border-radius: 14px;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input:focus {
+    background: #fff;
+    border-color: #007aff;
+    box-shadow: 0 0 0 4px rgba(0, 122, 255, 0.1);
+}
+
+#add-btn {
+    background: #007aff;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+#add-btn:hover {
+    background: #0063cc;
+    transform: translateY(-2px);
+}
+
+#add-btn:active {
+    transform: translateY(0);
+}
+
+/* Siyahı Elementləri */
+ul {
+    list-style: none;
+}
+
+li {
+    background: #fff;
+    margin-bottom: 12px;
+    padding: 16px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #f1f3f5;
+    animation: slideIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03);
+    transform: scale(1.02);
+}
+
+/* Tapşırıq Mətni */
+span {
+    font-size: 15px;
+    color: #4b5563;
+    transition: all 0.3s ease;
+}
+
+.done-text {
+    text-decoration: line-through;
+    color: #9ca3af;
+    opacity: 0.6;
+}
+
+/* Düymə Qrupu */
+div > button {
+    border: none;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-left: 6px;
+}
+
+.btn-done {
+    background: #eefaf3;
+    color: #10b981;
+}
+
+.btn-done:hover {
+    background: #10b981;
+    color: white;
+}
+
+.btn-delete {
+    background: #fff1f2;
+    color: #f43f5e;
+}
+
+.btn-delete:hover {
+    background: #f43f5e;
+    color: white;
+}
+
+/* Animasiyalar */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
